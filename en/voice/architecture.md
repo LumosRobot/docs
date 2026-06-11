@@ -1,0 +1,1 @@
+../../../lumos_analysis/lumos_voice/docs/application_architecture.md

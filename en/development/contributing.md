@@ -1,0 +1,1 @@
+../../../lumos_analysis/lumos_controller/CONTRIBUTING.md

@@ -1,0 +1,1 @@
+../../../lumos_analysis/docs/lcm_communication_spec.md
